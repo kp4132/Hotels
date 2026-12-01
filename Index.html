@@ -1,0 +1,298 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Hotel Royal Residency – Ulhasnagar, Maharashtra</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+<script src="https://cdn.tailwindcss.com/3.4.17"></script>
+<script src="https://cdn.jsdelivr.net/npm/lucide@0.263.1/dist/umd/lucide.min.js"></script>
+<script>
+tailwind.config={theme:{extend:{colors:{forest:'#14362D',ink:'#0F172A',ivory:'#FBF7EE',gold:'#D97706',amber2:'#F59E0B'},fontFamily:{serif:['"Cormorant Garamond"','Georgia','serif'],sans:['"Plus Jakarta Sans"','Inter','system-ui','sans-serif']}}}}
+</script>
+<style>
+:root{box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px);color-scheme:light}
+html{scroll-behavior:smooth;scroll-padding-top:calc(72px + env(safe-area-inset-top,0px))}
+body{background:#FBF7EE;color:#0F172A;font-family:'Plus Jakarta Sans',system-ui,sans-serif}
+.hero{background:radial-gradient(1200px 500px at 85% -10%,rgba(245,158,11,.22),transparent 60%),linear-gradient(160deg,#14362D 0%,#0f2a23 100%)}
+.pattern{background-image:repeating-linear-gradient(45deg,rgba(217,119,6,.08) 0 2px,transparent 2px 14px)}
+.map{background:#E7E1D0 repeating-linear-gradient(0deg,rgba(20,54,45,.08) 0 1px,transparent 1px 36px),repeating-linear-gradient(90deg,rgba(20,54,45,.08) 0 1px,transparent 1px 36px)}
+.tab[aria-selected=true]{background:#14362D;color:#fff;border-color:#14362D}
+:focus-visible{outline:2px solid #D97706;outline-offset:2px}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
+</style>
+</head>
+<body class="antialiased">
+
+<header class="sticky top-0 z-40 bg-ivory/95 backdrop-blur border-b border-forest/10" style="padding-top:env(safe-area-inset-top,0px)">
+  <div class="max-w-6xl mx-auto px-4 h-16 flex items-center justify-between">
+    <a href="#top" class="flex items-center gap-2">
+      <span class="w-9 h-9 rounded-full bg-forest text-amber2 grid place-items-center"><i data-lucide="crown" class="w-5 h-5"></i></span>
+      <span class="font-serif text-xl font-bold text-forest leading-none">Hotel Royal<br class="sm:hidden"> Residency</span>
+    </a>
+    <nav class="hidden md:flex items-center gap-7 text-sm font-medium text-forest">
+      <a href="#rooms" class="hover:text-gold">Rooms</a>
+      <a href="#amenities" class="hover:text-gold">Amenities</a>
+      <a href="#dining" class="hover:text-gold">Dining &amp; Events</a>
+      <a href="#location" class="hover:text-gold">Location</a>
+    </nav>
+    <div class="flex items-center gap-2">
+      <a href="#book" class="bg-gold hover:bg-amber-700 text-white text-sm font-semibold px-4 py-2 rounded-full transition">Book Now</a>
+      <button id="menuBtn" class="md:hidden p-2 text-forest" aria-label="Open menu" aria-expanded="false"><i data-lucide="menu" class="w-6 h-6"></i></button>
+    </div>
+  </div>
+  <div id="mobileMenu" class="hidden md:hidden border-t border-forest/10 bg-ivory px-4 py-3 grid gap-3 text-forest font-medium">
+    <a href="#rooms">Rooms</a><a href="#amenities">Amenities</a><a href="#dining">Dining &amp; Events</a><a href="#location">Location</a>
+  </div>
+</header>
+
+<main id="top">
+<!-- Hero -->
+<section class="hero text-white relative overflow-hidden">
+  <div class="pattern absolute inset-0"></div>
+  <div class="relative max-w-6xl mx-auto px-4 py-16 md:py-28 grid md:grid-cols-5 gap-10 items-center">
+    <div class="md:col-span-3">
+      <p class="text-amber2 font-medium mb-3 flex items-center gap-2"><i data-lucide="map-pin" class="w-4 h-4"></i> Ulhasnagar, Maharashtra</p>
+      <h1 class="font-serif text-5xl md:text-7xl font-bold leading-[1.02]">Comfortable stays, fine dining and celebrations under one roof.</h1>
+      <p class="mt-5 text-white/80 max-w-xl text-lg">Air-conditioned rooms for business travellers, spacious family stays, a multi-cuisine restaurant and a banquet hall for weddings and events.</p>
+      <div class="mt-8 flex flex-col sm:flex-row gap-3">
+        <a href="#book" class="bg-gold hover:bg-amber-600 text-white font-semibold px-6 py-3.5 rounded-full text-center flex items-center justify-center gap-2 transition"><i data-lucide="calendar-check" class="w-5 h-5"></i> Check Room Availability</a>
+        <a data-wa="Hello! I'd like to book a room at Hotel Royal Residency. Please share availability and tariff." href="#" target="_blank" rel="noopener" class="bg-white/10 border border-white/30 hover:bg-white/20 font-semibold px-6 py-3.5 rounded-full text-center flex items-center justify-center gap-2 transition"><i data-lucide="message-circle" class="w-5 h-5"></i> WhatsApp Booking</a>
+      </div>
+    </div>
+    <div class="md:col-span-2 grid gap-3">
+      <div class="bg-white/10 border border-white/15 rounded-2xl p-5 flex items-center gap-4"><i data-lucide="clock" class="w-8 h-8 text-amber2 shrink-0"></i><div><p class="font-semibold">24/7 Front Desk</p><p class="text-sm text-white/70">Check in any hour, day or night</p></div></div>
+      <div class="bg-white/10 border border-white/15 rounded-2xl p-5 flex items-center gap-4"><i data-lucide="wifi" class="w-8 h-8 text-amber2 shrink-0"></i><div><p class="font-semibold">Free High-Speed Wi-Fi</p><p class="text-sm text-white/70">In every room and public area</p></div></div>
+      <div class="bg-white/10 border border-white/15 rounded-2xl p-5 flex items-center gap-4"><i data-lucide="map-pinned" class="w-8 h-8 text-amber2 shrink-0"></i><div><p class="font-semibold">Prime Location</p><p class="text-sm text-white/70">Minutes from the station and highway</p></div></div>
+    </div>
+  </div>
+</section>
+
+<!-- Rooms -->
+<section id="rooms" class="max-w-6xl mx-auto px-4 py-16">
+  <h2 class="font-serif text-4xl md:text-5xl font-bold text-forest">Rooms and tariff</h2>
+  <p class="mt-2 text-ink/70 max-w-xl">Pick the room that suits your stay. Rates are per night for the room.</p>
+  <div id="tabs" role="tablist" class="mt-6 flex gap-2 overflow-x-auto pb-2 -mx-4 px-4"></div>
+  <div id="roomGrid" class="mt-4 grid sm:grid-cols-2 lg:grid-cols-3 gap-5"></div>
+</section>
+
+<!-- Amenities -->
+<section id="amenities" class="bg-forest text-white">
+  <div class="max-w-6xl mx-auto px-4 py-16">
+    <h2 class="font-serif text-4xl md:text-5xl font-bold">Amenities and facilities</h2>
+    <p class="mt-2 text-white/70 max-w-xl">Everything you need for a smooth stay, included in your booking or a call away.</p>
+    <div id="amenGrid" class="mt-8 grid grid-cols-2 lg:grid-cols-3 gap-4"></div>
+  </div>
+</section>
+
+<!-- Dining -->
+<section id="dining" class="max-w-6xl mx-auto px-4 py-16 grid md:grid-cols-2 gap-6">
+  <div class="rounded-3xl bg-white border border-forest/10 p-7">
+    <i data-lucide="utensils-crossed" class="w-9 h-9 text-gold"></i>
+    <h3 class="font-serif text-3xl font-bold text-forest mt-3">Multi-cuisine restaurant</h3>
+    <p class="mt-2 text-ink/75">North Indian, Indo-Chinese, Sindhi specialities and fresh tandoor, served from 7 AM to 11 PM. Breakfast buffet, family thalis and in-room dining.</p>
+    <p class="mt-4 text-sm font-semibold text-forest">Open daily, 7:00 AM – 11:00 PM</p>
+  </div>
+  <div class="rounded-3xl bg-white border border-forest/10 p-7">
+    <i data-lucide="party-popper" class="w-9 h-9 text-gold"></i>
+    <h3 class="font-serif text-3xl font-bold text-forest mt-3">Banquet and conference hall</h3>
+    <p class="mt-2 text-ink/75">Air-conditioned hall for up to 250 guests with stage, sound, projector and catering for weddings, engagements, birthdays and corporate meetings.</p>
+    <a data-wa="Hello! I'd like to enquire about the banquet hall at Hotel Royal Residency (date, guest count and menu)." href="#" target="_blank" rel="noopener" class="inline-flex items-center gap-2 mt-4 text-sm font-semibold text-gold hover:underline"><i data-lucide="message-circle" class="w-4 h-4"></i> Enquire about an event</a>
+  </div>
+</section>
+
+<!-- Reviews & nearby -->
+<section class="bg-white border-y border-forest/10">
+  <div class="max-w-6xl mx-auto px-4 py-16 grid lg:grid-cols-3 gap-10">
+    <div class="lg:col-span-2">
+      <div class="flex items-end gap-4 flex-wrap">
+        <h2 class="font-serif text-4xl md:text-5xl font-bold text-forest">Guest reviews</h2>
+        <p class="pb-2 text-sm text-ink/70 flex items-center gap-1"><i data-lucide="star" class="w-4 h-4 text-amber2 fill-amber2"></i><b>4.6</b> average from verified stays</p>
+      </div>
+      <div id="reviews" class="mt-6 grid md:grid-cols-2 gap-4"></div>
+    </div>
+    <div>
+      <h2 class="font-serif text-3xl font-bold text-forest">Nearby</h2>
+      <ul class="mt-4 divide-y divide-forest/10 rounded-2xl border border-forest/10 bg-ivory">
+        <li class="flex items-center gap-3 p-4"><i data-lucide="train-front" class="w-5 h-5 text-gold"></i><span class="flex-1">Ulhasnagar Railway Station</span><b class="text-forest">1.2 km</b></li>
+        <li class="flex items-center gap-3 p-4"><i data-lucide="route" class="w-5 h-5 text-gold"></i><span class="flex-1">Mumbai–Pune Highway</span><b class="text-forest">3 km</b></li>
+        <li class="flex items-center gap-3 p-4"><i data-lucide="building-2" class="w-5 h-5 text-gold"></i><span class="flex-1">Kalyan Business Hub</span><b class="text-forest">6 km</b></li>
+        <li class="flex items-center gap-3 p-4"><i data-lucide="shopping-bag" class="w-5 h-5 text-gold"></i><span class="flex-1">Central Market</span><b class="text-forest">0.8 km</b></li>
+        <li class="flex items-center gap-3 p-4"><i data-lucide="plane" class="w-5 h-5 text-gold"></i><span class="flex-1">Mumbai Airport</span><b class="text-forest">52 km</b></li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<!-- Booking + location -->
+<section id="book" class="max-w-6xl mx-auto px-4 py-16 grid lg:grid-cols-5 gap-8">
+  <div class="lg:col-span-3 rounded-3xl bg-white border border-forest/10 p-6 md:p-8">
+    <h2 class="font-serif text-4xl font-bold text-forest">Reserve your room</h2>
+    <p class="mt-1 text-ink/70">Send your dates and we will confirm availability on WhatsApp or by call.</p>
+    <form id="bookForm" class="mt-6 grid sm:grid-cols-2 gap-4" novalidate>
+      <label class="block text-sm font-medium">Guest name
+        <input id="fName" required type="text" autocomplete="name" class="mt-1 w-full rounded-xl border border-forest/20 bg-ivory px-4 py-3" placeholder="Full name"></label>
+      <label class="block text-sm font-medium">Phone / WhatsApp number
+        <input id="fPhone" required type="tel" inputmode="numeric" maxlength="10" autocomplete="tel-national" class="mt-1 w-full rounded-xl border border-forest/20 bg-ivory px-4 py-3" placeholder="10-digit mobile"></label>
+      <label class="block text-sm font-medium">Check-in
+        <input id="fIn" required type="date" class="mt-1 w-full rounded-xl border border-forest/20 bg-ivory px-4 py-3"></label>
+      <label class="block text-sm font-medium">Check-out
+        <input id="fOut" required type="date" class="mt-1 w-full rounded-xl border border-forest/20 bg-ivory px-4 py-3"></label>
+      <label class="block text-sm font-medium">Room type
+        <select id="fRoom" class="mt-1 w-full rounded-xl border border-forest/20 bg-ivory px-4 py-3"></select></label>
+      <label class="block text-sm font-medium">Number of guests
+        <select id="fGuests" class="mt-1 w-full rounded-xl border border-forest/20 bg-ivory px-4 py-3"></select></label>
+      <p id="fErr" class="sm:col-span-2 text-sm text-red-700 hidden" role="alert"></p>
+      <button type="submit" class="sm:col-span-2 bg-forest hover:bg-ink text-white font-semibold py-3.5 rounded-full flex items-center justify-center gap-2 transition"><i data-lucide="send" class="w-5 h-5"></i> Request booking</button>
+    </form>
+    <div id="confirm" class="hidden mt-6 rounded-2xl bg-emerald-50 border border-emerald-200 p-5" aria-live="polite">
+      <p class="font-semibold text-forest flex items-center gap-2"><i data-lucide="check-circle-2" class="w-5 h-5 text-emerald-600"></i> Request ready, <span id="cName"></span>!</p>
+      <p id="cSummary" class="mt-2 text-sm text-ink/80"></p>
+      <a id="cWa" href="#" target="_blank" rel="noopener" class="mt-4 inline-flex items-center gap-2 bg-[#25D366] text-white font-semibold px-5 py-3 rounded-full"><i data-lucide="message-circle" class="w-5 h-5"></i> Send on WhatsApp to confirm</a>
+    </div>
+  </div>
+
+  <div id="location" class="lg:col-span-2 grid gap-4 content-start">
+    <div class="rounded-3xl bg-white border border-forest/10 p-6">
+      <h3 class="font-serif text-3xl font-bold text-forest">Find us</h3>
+      <ul class="mt-4 space-y-3 text-sm">
+        <li class="flex gap-3"><i data-lucide="map-pin" class="w-5 h-5 text-gold shrink-0"></i>Hotel Royal Residency, Main Road, Ulhasnagar, Maharashtra 421003</li>
+        <li class="flex gap-3"><i data-lucide="log-in" class="w-5 h-5 text-gold shrink-0"></i>Check-in from 12:00 PM</li>
+        <li class="flex gap-3"><i data-lucide="log-out" class="w-5 h-5 text-gold shrink-0"></i>Check-out by 11:00 AM</li>
+        <li class="flex gap-3"><i data-lucide="phone" class="w-5 h-5 text-gold shrink-0"></i><a id="telLink" href="#" class="font-semibold text-forest"></a></li>
+      </ul>
+    </div>
+    <div class="map rounded-3xl border border-forest/10 h-56 relative grid place-items-center overflow-hidden">
+      <div class="text-center"><span class="w-12 h-12 rounded-full bg-gold text-white grid place-items-center mx-auto shadow-lg"><i data-lucide="map-pin" class="w-6 h-6"></i></span>
+      <p class="mt-2 font-semibold text-forest">Hotel Royal Residency</p><p class="text-xs text-ink/60">Map placeholder – embed Google Maps here</p></div>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer class="bg-ink text-white/80" style="padding-bottom:env(safe-area-inset-bottom,0px)">
+  <div class="max-w-6xl mx-auto px-4 py-10 grid sm:grid-cols-3 gap-6 text-sm">
+    <div><p class="font-serif text-2xl font-bold text-white">Hotel Royal Residency</p><p class="mt-2">Ulhasnagar, Maharashtra</p></div>
+    <div class="grid gap-1"><a href="#rooms" class="hover:text-amber2">Rooms</a><a href="#amenities" class="hover:text-amber2">Amenities</a><a href="#dining" class="hover:text-amber2">Dining &amp; Events</a><a href="#location" class="hover:text-amber2">Location</a></div>
+    <div><p>Front desk open 24/7</p><p class="mt-1" id="footPhone"></p></div>
+  </div>
+  <p class="border-t border-white/10 text-center text-xs py-4 px-4">© 2026 Hotel Royal Residency. Demo website. Rates exclude applicable GST.</p>
+</footer>
+
+<a id="waFloat" data-wa="Hello! I'd like to enquire about room booking at Hotel Royal Residency. Dates: ___ Guests: ___" href="#" target="_blank" rel="noopener" aria-label="Chat on WhatsApp" class="fixed right-4 z-50 w-14 h-14 rounded-full bg-[#25D366] text-white grid place-items-center shadow-xl hover:scale-105 transition" style="bottom:calc(16px + env(safe-area-inset-bottom,0px))"><i data-lucide="message-circle" class="w-7 h-7"></i></a>
+
+<script>
+// ---- Edit these details ----
+const HOTEL = { name: 'Hotel Royal Residency', phone: '9876543210' };
+const WA = '91' + HOTEL.phone;
+const waLink = t => 'https://wa.me/' + WA + '?text=' + encodeURIComponent(t);
+
+const ROOMS = [
+  { id:'Deluxe AC', cat:'Deluxe AC', bed:'Queen bed', cap:'2 Adults + 1 Child', price:2499, tags:['Wi-Fi','Smart TV','Room Service','Breakfast'], note:'Cosy AC room with work desk' },
+  { id:'Deluxe AC Twin', cat:'Deluxe AC', bed:'Twin beds', cap:'2 Adults', price:2299, tags:['Wi-Fi','Smart TV','Room Service','Breakfast'], note:'Ideal for colleagues and friends' },
+  { id:'Executive Suite', cat:'Executive Suite', bed:'King bed + sitting area', cap:'2 Adults + 1 Child', price:3999, tags:['Wi-Fi','Smart TV','Room Service','Breakfast'], note:'Separate lounge and bathtub' },
+  { id:'Premier Suite', cat:'Executive Suite', bed:'King bed + sofa bed', cap:'2 Adults + 2 Children', price:4999, tags:['Wi-Fi','Smart TV','Room Service','Breakfast'], note:'Our largest suite with city view' },
+  { id:'Family Room', cat:'Family Room', bed:'1 King + 1 Single bed', cap:'3 Adults + 1 Child', price:3499, tags:['Wi-Fi','Smart TV','Room Service','Breakfast'], note:'Space for the whole family' },
+  { id:'Family Deluxe', cat:'Family Room', bed:'2 Queen beds', cap:'4 Adults', price:3999, tags:['Wi-Fi','Smart TV','Room Service','Breakfast'], note:'Two queen beds, extra wardrobe' }
+];
+const TAB_NAMES = ['All Rooms','Deluxe AC','Executive Suite','Family Room'];
+const TAG_ICON = {'Wi-Fi':'wifi','Smart TV':'tv','Room Service':'concierge-bell','Breakfast':'coffee'};
+const AMEN = [
+  ['utensils','Multi-Cuisine Restaurant','Veg and non-veg menus, 7 AM to 11 PM'],
+  ['presentation','Banquet &amp; Conference Hall','Seats up to 250 with AV support'],
+  ['car','Free Parking','Secure parking for cars and two-wheelers'],
+  ['zap','Power Backup','Full generator backup, 24 hours'],
+  ['bus','Airport / Station Pickup','Pre-book a cab at the front desk'],
+  ['shirt','Laundry Service','Same-day wash and press']
+];
+const REVIEWS = [
+  ['Rohit Mehta','Business traveller',5,'Spotless room, fast Wi-Fi and a friendly front desk that checked me in at 2 AM. Will stay again.'],
+  ['Priya &amp; Sandeep Jain','Family stay',5,'The family room was roomy and the kids loved the breakfast. Staff helped with a station cab.'],
+  ['Anita Deshmukh','Wedding guest',4,'Booked six rooms for a family wedding in the banquet. Good food and well managed service.'],
+  ['Imran Shaikh','Weekend stay',5,'Great value for the location. Quiet rooms, hot water on time and clean linen.']
+];
+
+const $ = s => document.querySelector(s);
+const inr = n => '₹' + n.toLocaleString('en-IN');
+const icons = () => lucide.createIcons();
+
+// WhatsApp links
+document.querySelectorAll('[data-wa]').forEach(a => a.href = waLink(a.dataset.wa));
+$('#telLink').href = 'tel:+' + WA; $('#telLink').textContent = '+91 ' + HOTEL.phone.slice(0,5) + ' ' + HOTEL.phone.slice(5);
+$('#footPhone').textContent = 'Call / WhatsApp: +91 ' + HOTEL.phone;
+
+// Mobile menu
+$('#menuBtn').onclick = () => { const m = $('#mobileMenu'); const open = m.classList.toggle('hidden') === false; $('#menuBtn').setAttribute('aria-expanded', open); };
+document.querySelectorAll('#mobileMenu a').forEach(a => a.onclick = () => $('#mobileMenu').classList.add('hidden'));
+
+// Rooms
+let active = 'All Rooms';
+function renderTabs() {
+  $('#tabs').innerHTML = TAB_NAMES.map(t => `<button role="tab" aria-selected="${t===active}" data-t="${t}" class="tab shrink-0 px-4 py-2 rounded-full border border-forest/25 text-sm font-semibold text-forest bg-white transition">${t}</button>`).join('');
+  document.querySelectorAll('.tab').forEach(b => b.onclick = () => { active = b.dataset.t; renderTabs(); renderRooms(); });
+}
+function renderRooms() {
+  const list = ROOMS.filter(r => active === 'All Rooms' || r.cat === active);
+  $('#roomGrid').innerHTML = list.map(r => `
+    <article class="rounded-3xl bg-white border border-forest/10 overflow-hidden flex flex-col">
+      <div class="pattern bg-forest/95 h-28 p-5 flex items-end justify-between text-white" style="background-color:#14362D">
+        <span class="text-xs font-semibold bg-gold px-3 py-1 rounded-full">${r.cat}</span>
+        <i data-lucide="bed-double" class="w-9 h-9 text-amber2"></i>
+      </div>
+      <div class="p-5 flex-1 flex flex-col">
+        <h3 class="font-serif text-2xl font-bold text-forest">${r.id}</h3>
+        <p class="text-sm text-ink/65">${r.note}</p>
+        <ul class="mt-3 text-sm space-y-1.5">
+          <li class="flex gap-2 items-center"><i data-lucide="bed" class="w-4 h-4 text-gold"></i>${r.bed}</li>
+          <li class="flex gap-2 items-center"><i data-lucide="users" class="w-4 h-4 text-gold"></i>${r.cap}</li>
+        </ul>
+        <div class="mt-3 flex flex-wrap gap-2">${r.tags.map(t => `<span class="inline-flex items-center gap-1 text-xs bg-ivory border border-forest/10 rounded-full px-2.5 py-1"><i data-lucide="${TAG_ICON[t]}" class="w-3 h-3 text-forest"></i>${t==='Breakfast'?'Complimentary Breakfast':t}</span>`).join('')}</div>
+        <div class="mt-auto pt-5 flex items-end justify-between gap-3">
+          <div><p class="text-2xl font-bold text-forest">${inr(r.price)}<span class="text-sm font-medium text-ink/60"> / night</span></p><p class="text-xs text-ink/55">+ 12% GST (tax extra)</p></div>
+          <button data-book="${r.id}" class="bg-gold hover:bg-amber-700 text-white text-sm font-semibold px-4 py-2.5 rounded-full transition">Book This Room</button>
+        </div>
+      </div>
+    </article>`).join('');
+  document.querySelectorAll('[data-book]').forEach(b => b.onclick = () => { $('#fRoom').value = b.dataset.book; $('#book').scrollIntoView(); $('#fName').focus({preventScroll:true}); });
+  icons();
+}
+renderTabs(); renderRooms();
+
+// Amenities, reviews
+$('#amenGrid').innerHTML = AMEN.map(a => `<div class="rounded-2xl bg-white/5 border border-white/10 p-5"><i data-lucide="${a[0]}" class="w-7 h-7 text-amber2"></i><p class="mt-3 font-semibold">${a[1]}</p><p class="text-sm text-white/65 mt-1">${a[2]}</p></div>`).join('');
+$('#reviews').innerHTML = REVIEWS.map(r => `<figure class="rounded-2xl bg-ivory border border-forest/10 p-5"><div class="flex gap-0.5 mb-2">${[1,2,3,4,5].map(i => `<i data-lucide="star" class="w-4 h-4 ${i<=r[2]?'text-amber2 fill-amber2':'text-ink/20'}"></i>`).join('')}</div><blockquote class="text-sm text-ink/85">${r[3]}</blockquote><figcaption class="mt-3 text-sm"><b class="text-forest">${r[0]}</b> <span class="text-ink/60">– ${r[1]}</span> <span class="inline-flex items-center gap-1 text-emerald-700 text-xs ml-1"><i data-lucide="badge-check" class="w-3.5 h-3.5"></i>Verified</span></figcaption></figure>`).join('');
+
+// Form
+$('#fRoom').innerHTML = ROOMS.map(r => `<option value="${r.id}">${r.id} – ${inr(r.price)}/night</option>`).join('');
+$('#fGuests').innerHTML = [1,2,3,4,5,6].map(n => `<option value="${n}" ${n===2?'selected':''}>${n} Guest${n>1?'s':''}</option>`).join('');
+const iso = d => d.toISOString().slice(0,10);
+const today = new Date(), tom = new Date(Date.now() + 864e5);
+$('#fIn').min = iso(today); $('#fIn').value = iso(today);
+$('#fOut').min = iso(tom); $('#fOut').value = iso(tom);
+$('#fIn').onchange = () => { const n = new Date(new Date($('#fIn').value).getTime() + 864e5); $('#fOut').min = iso(n); if ($('#fOut').value <= $('#fIn').value) $('#fOut').value = iso(n); };
+$('#fPhone').oninput = e => e.target.value = e.target.value.replace(/\D/g,'');
+
+$('#bookForm').onsubmit = e => {
+  e.preventDefault();
+  const name = $('#fName').value.trim(), phone = $('#fPhone').value, inD = $('#fIn').value, outD = $('#fOut').value;
+  const err = $('#fErr'); let msg = '';
+  if (name.length < 2) msg = 'Enter the guest name.';
+  else if (!/^[6-9]\d{9}$/.test(phone)) msg = 'Enter a valid 10-digit Indian mobile number.';
+  else if (!inD || !outD || outD <= inD) msg = 'Check-out must be after check-in.';
+  err.textContent = msg; err.classList.toggle('hidden', !msg);
+  if (msg) return;
+  const room = ROOMS.find(r => r.id === $('#fRoom').value);
+  const nights = Math.round((new Date(outD) - new Date(inD)) / 864e5);
+  const fmt = d => new Date(d).toLocaleDateString('en-IN', {day:'numeric', month:'short', year:'numeric'});
+  const total = room.price * nights;
+  const text = `Hello ${HOTEL.name}, I'd like to book a room.\nName: ${name}\nPhone: ${phone}\nRoom: ${room.id}\nCheck-in: ${fmt(inD)}\nCheck-out: ${fmt(outD)} (${nights} night${nights>1?'s':''})\nGuests: ${$('#fGuests').value}\nEstimated tariff: ${inr(total)} + GST\nPlease confirm availability.`;
+  $('#cName').textContent = name.split(' ')[0];
+  $('#cSummary').textContent = `${room.id}, ${fmt(inD)} to ${fmt(outD)} (${nights} night${nights>1?'s':''}), ${$('#fGuests').value} guest(s). Estimated ${inr(total)} + GST.`;
+  $('#cWa').href = waLink(text);
+  $('#confirm').classList.remove('hidden'); $('#confirm').scrollIntoView({block:'center'}); icons();
+};
+icons();
+</script>
+</body>
+</html>
